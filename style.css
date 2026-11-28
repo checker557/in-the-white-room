@@ -1,5 +1,15 @@
 /* プレイヤーに見せる範囲 */
-.viewport {
+.viewport {  
+.trapezoid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 33.333333%;
+  height: 100vh;
+  background-color: #3b82f6;
+  clip-path: polygon(0 0, 25% 0, 25% 75%, 0 100%);
+}
+
   width: 100%;
   height: 100vh;
   overflow: hidden;
@@ -43,14 +53,6 @@ h1 {
   z-index: 1;
 }
 
-.trapezoid {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 33.333333%;
-  height: 100vh;
-  background-color: #3b82f6;
-  clip-path: polygon(0 0, 25% 0, 25% 75%, 0 100%);
-}
+
 
 
