@@ -47,6 +47,6 @@ h1 {
   width: 240px;
   height: 720px;
   background-color: #3b82f6;
-  clip-path: polygon(0% 0%, 25% 0%, 25% 33%, 0% 0%);
+  clip-path: polygon(0% 0%, 25% 0%, 25% 33%, 0% 100%);
 }
 
