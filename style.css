@@ -44,7 +44,7 @@ h1 {
 }
 
 .trapezoid {
-  width: 300px;
+  width: 480px;
   height: 100px;
   background-color: #3b82f6;
   clip-path: polygon(0% 0%, 240 0%, 240 33%, 0% 100%);
