@@ -48,8 +48,8 @@ h1 {
   top: 0;
   left: 0;
   width: 1280px;
-  height: 720px;
+  height: 100px;
   background-color: #3b82f6;
-  clip-path: polygon(0% 0%, 25% 0%, 25% 480, 0% 720);
+  clip-path: polygon(0% 0%, 25% 0%, 25% 66%, 0% 100%);
 }
 
