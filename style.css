@@ -14,6 +14,7 @@
    height: 100vh;
 　  background-color: #3b82f6;
    clip-path: polygon(0 0, 25% 0, 25% 75%, 0 100%);
+   z-index: 2;
 　}
 
 /* 部屋全体 */
