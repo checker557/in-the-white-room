@@ -1,6 +1,12 @@
 /* プレイヤーに見せる範囲 */
 .viewport {  
-　.trapezoid {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.trapezoid {
    position: absolute;
 　  top: 0;
 　  left: 0;
@@ -9,12 +15,6 @@
 　  background-color: #3b82f6;
    clip-path: polygon(0 0, 25% 0, 25% 75%, 0 100%);
 　}
-
-  width: 100%;
-  height: 100vh;
-  overflow: hidden;
-  position: relative;
-}
 
 /* 部屋全体 */
 .room {
