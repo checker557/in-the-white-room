@@ -44,6 +44,9 @@ h1 {
 }
 
 .trapezoid {
+  position: absolute
+  top: 0;
+  left: 0;
   width: 240px;
   height: 100px;
   background-color: #3b82f6;
