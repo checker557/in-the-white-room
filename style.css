@@ -18,7 +18,7 @@
 }
 
 .trapezoid {
-/*  border: 6px solid #000000; */
+  border: 6px solid #000000;
 }
 
 .room-lines {
@@ -34,7 +34,7 @@
 .room-lines polyline {
   fill: none;
   stroke: #000000;
-  stroke-width: 6px;
+  stroke-width:0px;
 }
 
 /* 部屋全体 */
