@@ -17,6 +17,10 @@
   z-index: 2;
 }
 
+.trapezoid {
+  border: 2px solid #333333;
+}
+
 /* 部屋全体 */
 .room {
   width: 300%;
