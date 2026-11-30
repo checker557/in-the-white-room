@@ -35,7 +35,7 @@
 .room-lines polyline {
   fill: none;
   stroke: #000000;
-  stroke-widt: 1px;
+  stroke-widt: 3px;
 } 
 
 /* 部屋全体 */
