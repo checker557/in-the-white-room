@@ -30,7 +30,7 @@
 
 .room-lines polyline {
   fill: none;
-  stroke: #000000;
+  stroke: #ff0000;
   stroke-widt: 6px;
 } 
 
