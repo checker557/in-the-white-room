@@ -1,3 +1,4 @@
+
 /* プレイヤーに見せる範囲 */
 .viewport {  
   width: 100%;
@@ -29,13 +30,13 @@
   height: 100%;
   z-index: 3;
   pointer-events: none;
-} 
+}
 
 .room-lines polyline {
   fill: none;
   stroke: #000000;
   stroke-widt: 1px;
-} 
+}
 
 /* 部屋全体 */
 .room {
