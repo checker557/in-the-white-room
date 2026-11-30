@@ -21,7 +21,7 @@
   border: 6px solid #000000;
 }
 
-/* .room-lines {
+.room-lines {
   position: absolute;
   top: 0;
   left: 0;
@@ -29,7 +29,7 @@
   height: 100%;
   z-index: 3;
   pointer-events: none;
-} */
+} 
 
 .room-lines polyline {
   fill: none;
