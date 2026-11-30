@@ -31,11 +31,11 @@
   pointer-events: none;
 } 
 
-.room-lines polyline {
+/* .room-lines polyline {
   fill: none;
   stroke: #000000;
   stroke-widt: 1px;
-}
+} */
 
 /* 部屋全体 */
 .room {
