@@ -23,11 +23,6 @@ function changeScreen(screen) {
       <!-- 左画面 -->
       <div class="screen" id="left-screen">
         
-       <button class="move-object right-button" onclick="changeScreen(1)">
-         中央へ
-       </button>
-
-
         <!-- 背景とタイトル -->
         <div class="room"></div> 
 
@@ -46,12 +41,6 @@ function changeScreen(screen) {
 
       <!-- 中央画面 -->
       <div class="screen" id="center-screen">
-        <button class="move-object left-button" onclick="changeScreen(0)">
-         左側へ
-       </button>
-        <button class="move-object right-button" onclick="changeScreen(2)">
-         右側へ
-       </button>
         
          <div class="room">
           <h1>In the White Room</h1>
@@ -66,12 +55,7 @@ function changeScreen(screen) {
       </div>
 
       <!-- 右画面 -->
-      <div class="screen" id="right-screen">
-
-        <button class="move-object left-button" onclick="changeScreen(1)">
-         中央へ
-       </button>
-        
+      <div class="screen" id="right-screen"> 
 
         <div class="room"></div>
 
@@ -90,6 +74,16 @@ function changeScreen(screen) {
         </svg>
 
       </div>
+      
+
+      <button class="move-object left-button" onclick="changeScreen(0)">
+  左へ
+</button>
+
+<button class="move-object right-button" onclick="changeScreen(1)">
+  右へ
+</button>
+
 
     </div>
 
