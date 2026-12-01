@@ -7,6 +7,10 @@
   position: relative;
 }
 
+.inactive {
+  opacity: 0.3;
+}
+
 /* 3画面全体 */
 
 .room-world {
