@@ -92,7 +92,7 @@
 .room-lines polyline {
   fill: none;
   stroke: #000000;
-  stroke-width: 1px;
+  stroke-width: 2px;
 }
 
 /* タイトル */
