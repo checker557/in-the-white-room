@@ -100,7 +100,7 @@ h1 {
   position: absolute;
   top: 35%;
   left: 0;
-  width: 100vw;
+  width: 100%;
   margin: 0;
   text-align: center;
   color: #333333;
@@ -108,7 +108,6 @@ h1 {
   font-weight: normal;
   z-index: 1;
 }
-
 
 
 
