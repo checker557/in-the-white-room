@@ -9,6 +9,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
+<script>
+function changeScreen(screen) {
+  const room = document.querySelector(".room-world");
+  room.style.transform = `translateX(-${screen * 100}vw)`;
+}
+</script>
+
 <body>
   <div class="viewport">
     <div class="room-world">
