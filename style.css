@@ -85,6 +85,10 @@
   vector-effect: non-scaling-stroke;
 }
 
+.trapezoid {
+  clip-path: polygon(100 0, 75% 0, 75% 75%, 100 100%);
+}
+
 /* タイトル */
 h1 {
   position: absolute;
