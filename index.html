@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
+  
+<script>
 let currentScreen = 0;
 
 function changeScreen(direction) {
@@ -42,6 +44,7 @@ function changeScreen(direction) {
   document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
   document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
 }
+<script>
 
 <body>
   <div class="viewport">
@@ -109,7 +112,7 @@ function changeScreen(direction) {
       左へ
     </button>
 
-    <button class="move-object right-button" onclick="changeScreen(1)">.
+    <button class="move-object right-button" onclick="changeScreen(1)">
       右へ
     </button>
 
