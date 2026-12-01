@@ -48,10 +48,20 @@ function changeScreen(screen) {
 
       <!-- 中央画面 -->
       <div class="screen" id="center-screen">
+        <button class="move-object" onclick="changeScreen(0)">
+         左側へ
+       </button>
+        <button class="move-object" onclick="changeScreen(2)">
+         右側へ
+       </button>
       </div>
 
       <!-- 右画面 -->
       <div class="screen" id="right-screen">
+
+        <button class="move-object" onclick="changeScreen(1)">
+         中央へ
+       </button>
         
 　　　　　<!-- 右壁 -->
         <div class="trapezoid"></div>
