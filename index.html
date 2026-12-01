@@ -1,61 +1,48 @@
 
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>In the White Room</title>
-
   <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
-<div class="viewport">
-  <div class="room-world">
+  <div class="viewport">
+    <div class="room-world">
 
-    <!-- 左画面 -->
-    <div class="screen" id="left-screen">
-      　<svg class="room-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
-  <polyline points="25 75, 0 101" />
-  <polyline points="25 0, 25 75" />
-  <polyline points="25,75 100,75" />
-  <polyline points="0,0 0,100" />
-   .room-lines polyline {
-  fill: none;
-  stroke: #000000;
-  stroke-width: 1px;
-}
-         
-</div>
-  <div class="room">
-    <h1> In the White Room</h1>
-    <div class="floor-line"></div>
+      <!-- 左画面 -->
+      <div class="screen" id="left-screen">
+
+        <!-- 背景とタイトル -->
+        <div class="room">
+          <h1>In the White Room</h1>
+        </div>
+
+        <!-- 左壁 -->
+        <div class="trapezoid"></div>
+
+        <!-- 境界線 -->
+        <svg class="room-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <polyline points="25,75 0,101" />
+          <polyline points="25,0 25,75" />
+          <polyline points="25,75 100,75" />
+          <polyline points="0,0 0,100" />
+        </svg>
+
+      </div>
+
+      <!-- 中央画面 -->
+      <div class="screen" id="center-screen">
+      </div>
+
+      <!-- 右画面 -->
+      <div class="screen" id="right-screen">
+      </div>
+
+    </div>
   </div>
-  
-  <div class="trapezoid"></div>
-  
-
-</svg>
-
-  
-</div>
-
-    </div>
-
-    <!-- 中央画面 -->
-    <div class="screen">
-      <!-- 中央画面の背景・境界線 -->
-    </div>
-
-    <!-- 右画面 -->
-    <div class="screen">
-      <!-- 右画面の背景・台形・境界線 -->
-    </div>
-
-  </div>
-
 </body>
 </html>
-
-
