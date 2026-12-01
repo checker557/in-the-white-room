@@ -9,12 +9,39 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<script>
-function changeScreen(screen) {
+let currentScreen = 0;
+
+function changeScreen(direction) {
   const room = document.querySelector(".room-world");
-  room.style.transform = `translateX(-${screen * 100}vw)`;
+
+  const nextScreen = currentScreen + direction;
+
+  if (nextScreen < 0 || nextScreen > 2) {
+    return;
+  }
+
+  currentScreen = nextScreen;
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+
+  document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
+  document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
+}let currentScreen = 0;
+
+function changeScreen(direction) {
+  const room = document.querySelector(".room-world");
+
+  const nextScreen = currentScreen + direction;
+
+  if (nextScreen < 0 || nextScreen > 2) {
+    return;
+  }
+
+  currentScreen = nextScreen;
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+
+  document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
+  document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
 }
-</script>
 
 <body>
   <div class="viewport">
@@ -76,14 +103,15 @@ function changeScreen(screen) {
       </div>
 
     </div>
+    
 
-    <button class="move-object left-button" onclick="changeScreen(0)">
-        左へ
-      </button>
+    <button class="move-object left-button inactive" onclick="changeScreen(-1)">
+      左へ
+    </button>
 
-    <button class="move-object right-button" onclick="changeScreen(1)">
-        右へ
-      </button>
+    <button class="move-object right-button" onclick="changeScreen(1)">.
+      右へ
+    </button>
 
     <link rel="stylesheet" href="style.css?v=2">
     
