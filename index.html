@@ -66,6 +66,17 @@ function changeScreen(screen) {
 　　　　　<!-- 右壁 -->
         <div class="trapezoid"></div>
 
+        .trapezoid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fcfcfd;
+  clip-path: polygon(100 0, 75% 0, 75% 75%, 100 100%);
+  z-index: 2;
+}
+
         <!-- 境界線 -->
         <svg class="room-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
           <polyline points="100,0 100,101" />
