@@ -12,14 +12,11 @@
 
 <body>
 <div class="viewport">
-  <div class="room">
-    <div class="floor-line"></div>
-    <h1>In the White Room</h1>
-  </div>
-  
-  <div class="trapezoid"></div>
-  
-　<svg class="room-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+  <div class="room-world">
+
+    <!-- 左画面 -->
+    <div class="screen">
+      　<svg class="room-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
   <polyline points="25 75, 0 101" />
   <polyline points="25 0, 25 75" />
   <polyline points="25,75 100,75" />
@@ -29,6 +26,28 @@
   stroke: #ff0000;
   stroke-width: 6px;
 }
+    </div>
+
+    <!-- 中央画面 -->
+    <div class="screen">
+      <!-- 中央画面の背景・境界線 -->
+    </div>
+
+    <!-- 右画面 -->
+    <div class="screen">
+      <!-- 右画面の背景・台形・境界線 -->
+    </div>
+
+  </div>
+</div>
+  <div class="room">
+    <div class="floor-line"></div>
+    <h1>In the White Room</h1>
+  </div>
+  
+  <div class="trapezoid"></div>
+  
+
 </svg>
 
   
