@@ -9,8 +9,25 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-  
+<script>
+let currentScreen = 0;
 
+function changeScreen(direction) {
+  const room = document.querySelector(".room-world");
+
+  const nextScreen = currentScreen + direction;
+
+  if (nextScreen < 0 || nextScreen > 2) {
+    return;
+  }
+
+  currentScreen = nextScreen;
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+
+  document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
+  document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
+}
+</script>
 
 <body>
   <div class="viewport">
