@@ -25,6 +25,15 @@
   z-index: 5;
 }
 
+.move-object {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  width: 5px;
+  height: 5px;
+  z-index: 5;
+}
+
 /* 各画面 */
 
 .screen {
