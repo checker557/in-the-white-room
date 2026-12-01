@@ -92,7 +92,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: #fcfcfd;
+  background: #ff0000;
   clip-path: polygon(100% 0%, 75% 0%, 75% 75%, 100% 100%);
   z-index: 2;
 }
