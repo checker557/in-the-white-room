@@ -19,19 +19,17 @@
 .move-object {
   position: absolute;
   top: 50%;
-  left: 100%;
   width: 5px;
   height: 5px;
   z-index: 5;
 }
 
-.move-object {
-  position: absolute;
-  top: 50%;
+.left-button {
   left: 0%;
-  width: 5px;
-  height: 5px;
-  z-index: 5;
+}
+
+.right-button {
+  left: 100%;
 }
 
 /* 各画面 */
