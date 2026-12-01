@@ -100,5 +100,6 @@ h1 {
 }
 
 .right-wall {
+  background: #ff0000;
   transform: scaleX(-1);
 }
