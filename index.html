@@ -15,7 +15,10 @@ function startGame() {
   if (gameStarted) return;
 
   gameStarted = true;
+  
+  const title = document.getElementById("game-title");
 
+  title.classList.remove("title-visible");
   document.querySelectorAll(".move-object").forEach(button => {
     button.classList.add("visible");
   });
