@@ -8,7 +8,8 @@
 
 #game-title {
   opacity: 0;
-  transition: opacity 1.5s ease;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
 }
 
 #game-title.title-visible {
