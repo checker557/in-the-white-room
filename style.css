@@ -1,7 +1,7 @@
 
 /* プレイヤーに見せる範囲 */
 .viewport {  
-  width: 100%;
+  width: 200%;
   height: 100vh;
   overflow: hidden;
   position: relative;
