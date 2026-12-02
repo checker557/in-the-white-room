@@ -8,12 +8,15 @@
 </head>
 
 
+
 <script>
 let currentScreen = 1;
+let gameStarted = false;
 
 function changeScreen(direction) {
-  const room = document.querySelector(".room-world");
+  if (!gameStarted) return;
 
+  const room = document.querySelector(".room-world");
   const nextScreen = currentScreen + direction;
 
   if (nextScreen < 0 || nextScreen > 2) {
@@ -28,11 +31,6 @@ function changeScreen(direction) {
   document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
 }
 
-window.addEventListener("DOMContentLoaded", () => {
-  changeScreen(0);
-});
-let gameStarted = false;
-
 function startGame() {
   if (gameStarted) return;
 
@@ -40,8 +38,16 @@ function startGame() {
 
   document.getElementById("game-title").classList.add("hidden");
 }
+
+window.addEventListener("DOMContentLoaded", () => {
+  const room = document.querySelector(".room-world");
+
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+
   document.querySelector(".viewport").addEventListener("click", startGame);
+});
 </script>
+
 
 
 <body>
