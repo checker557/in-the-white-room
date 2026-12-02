@@ -57,6 +57,9 @@ function confirmAge() {
   localStorage.setItem("playerAge", age);
 
   document.getElementById("age-check").classList.add("hidden");
+  document.querySelectorAll(".move-object").forEach(button => {
+  button.classList.add("visible");
+});
 
   // 次は宣誓画面へ進む処理を追加する予定
 }
