@@ -241,9 +241,11 @@
 <script>
 let currentScreen = 1;
 let gameStarted = false; 
+let titleReady = false;
+
 
 function startGame() {
-  if (gameStarted) return;
+  if (!titleReady || gameStarted) return;
 
   gameStarted = true;
   
@@ -298,7 +300,8 @@ function showTerms() {
 
 function finishTerms() {
   document.getElementById("terms-screen").classList.add("hidden");
-  document.getElementById("start-guide").classList.remove("hidden")
+  titleReady = true;
+  document.getElementById("start-guide").classList.remove("hidden");
 
   const title = document.getElementById("game-title");
   title.classList.remove("hidden");
