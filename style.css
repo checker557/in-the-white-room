@@ -6,6 +6,19 @@
   position: relative;
 }
 
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+#start-guide {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
 #game-title {
   opacity: 0;
   transition: opacity 0.3s ease;
