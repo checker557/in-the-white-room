@@ -57,11 +57,15 @@ function confirmAge() {
   localStorage.setItem("playerAge", age);
 
   document.getElementById("age-check").classList.add("hidden");
-  document.querySelectorAll(".move-object").forEach(button => {
-  button.classList.add("visible");
-});
+  document.getElementById("oath-screen").classList.remove("hidden");
 
   // 次は宣誓画面へ進む処理を追加する予定
+}
+
+  function showTerms() {
+  document.getElementById("oath-screen").classList.add("hidden");
+
+  // 次は利用規約画面を表示する予定
 }
   window.addEventListener("DOMContentLoaded", () => {
   const room = document.querySelector(".room-world");
@@ -169,6 +173,28 @@ function confirmAge() {
 
       <button onclick="confirmAge()">決定</button>
     </div>
+    
+<!-- 宣誓 -->
+<div class="intro-panel hidden" id="oath-screen">
+  <h2>制作者からの宣誓</h2>
+
+  <p>
+    私は、プレイヤーの皆様に以下のことを誓います。
+  </p>
+
+  <p>
+    ・長時間の放置を要求する実績はありません。<br>
+    ・ログイン日数によって解除できなくなる実績はありません。<br>
+    ・運任せだけで解除する実績はありません。
+  </p>
+
+  <p>
+    以上を確認のうえ、安心してお楽しみください。
+  </p>
+
+  <button onclick="showTerms()">確認しました</button>
+</div>
+
 
 
     <button class="move-object left-button" onclick="changeScreen(-1)">
