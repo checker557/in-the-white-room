@@ -12,6 +12,10 @@ let currentScreen = 1;
 let gameStarted = false; 
 
 function startGame() {
+  alert("クリック処理は呼ばれた！");
+}
+
+/* function startGame() {
   if (gameStarted) return;
 
   gameStarted = true;
@@ -22,7 +26,7 @@ function startGame() {
   document.querySelectorAll(".move-object").forEach(button => {
     button.classList.add("visible");
   });
-}
+} */
 
 function changeScreen(direction) {
   if (!gameStarted) return;
