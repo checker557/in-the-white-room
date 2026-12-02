@@ -67,10 +67,11 @@ function showTerms() {
 
   document.querySelectorAll(".move-object").forEach(button => {
     button.classList.add("visible");
-    const title = document.getElementById("game-title");
-title.classList.remove("hidden");
-title.classList.add("title-visible");
   });
+
+  const title = document.getElementById("game-title");
+  title.classList.remove("hidden");
+  title.classList.add("title-visible");
 }
 
 function confirmAge() {
