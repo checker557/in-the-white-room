@@ -49,7 +49,10 @@ function showTerms() {
   document.getElementById("oath-screen").classList.add("hidden");
   document.getElementById("terms-screen").classList.remove("hidden");
 
-    function checkTermsScroll() {
+  checkTermsScroll();
+}
+
+  function checkTermsScroll() {
   const content = document.getElementById("terms-content");
   const button = document.getElementById("terms-agree-button");
 
@@ -57,7 +60,6 @@ function showTerms() {
     button.disabled = false;
     button.textContent = "同意して進む";
   }
-}
 }
 
   function finishTerms() {
@@ -88,7 +90,7 @@ function confirmAge() {
   const room = document.querySelector(".room-world");
 
     document.getElementById("terms-content").addEventListener("scroll", checkTermsScroll);
-    checkTermsScroll();
+    
   room.style.transform = `translateX(-${currentScreen * 100}vw)`;
 });
 </script>
