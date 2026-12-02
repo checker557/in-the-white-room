@@ -8,7 +8,11 @@
 }
 
 #game-title {
-  cursor: pointer;
+  transition: opacity 1.5s ease;
+}
+
+#game-title.hidden {
+  opacity: 0;
 }
 
 .inactive {
