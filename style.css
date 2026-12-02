@@ -6,8 +6,16 @@
   position: relative;
 }
 
-#start-guide.hidden {
-  display: none;
+#start-guide {
+  position: absolute;
+  top: 45%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  animation: pulse 1.5s ease-in-out infinite;
+  z-index: 20;
 }
 
 @keyframes pulse {
