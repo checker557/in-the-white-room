@@ -132,7 +132,9 @@ h1 {
   color: #333333;
   font-size: 24px;
   font-weight: normal;
-  z-index: 4;
+  z-index: 20;
+  pointer-events: auto;
+
 }
 
 .right-wall {
