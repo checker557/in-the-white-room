@@ -33,21 +33,33 @@ function startGame() {
   if (gameStarted) return;
 
   gameStarted = true;
-const title = document.getElementById("game-title");
-title.style.opacity = "0";
 
-  document.querySelectorAll(".move-object").forEach(button => {
-  button.classList.add("visible");
-});
+  const title = document.getElementById("game-title");
+  title.style.opacity = "0";
+
+  document.getElementById("horror-warning").classList.remove("hidden");
 }
 
-window.addEventListener("DOMContentLoaded", () => {
-  const room = document.querySelector(".room-world");
+function showAgeCheck() {
+  document.getElementById("horror-warning").classList.add("hidden");
+  document.getElementById("age-check").classList.remove("hidden");
+}
 
-  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+function confirmAge() {
+  const ageInput = document.getElementById("age-input");
+  const age = Number(ageInput.value);
 
-  document.querySelector(".viewport").addEventListener("click", startGame);
-});
+  if (!Number.isInteger(age) || age < 1 || age > 200) {
+    alert("1〜200の整数を入力してください。");
+    return;
+  }
+
+  localStorage.setItem("playerAge", age);
+
+  document.getElementById("age-check").classList.add("hidden");
+
+  // 次は宣誓画面へ進む処理を追加する予定
+}
 </script>
 
 
@@ -79,7 +91,7 @@ window.addEventListener("DOMContentLoaded", () => {
       <div class="screen" id="center-screen">
         
          <div class="room">
-          <h1 id="game-title">In the White Room</h1>
+          <h1 id="game-title" oneclick="startgame()">In the White Room</h1>
          </div>
 
         <!-- 境界線 -->
@@ -112,7 +124,49 @@ window.addEventListener("DOMContentLoaded", () => {
       </div>
 
     </div>
-    
+
+        <!-- ホラー警告 -->
+    <div class="intro-panel" id="horror-warning">
+      <h2>警告</h2>
+      <p>
+        一部の実績を解除する過程で、通常のゲームプレイとは異なる演出が表示される場合があります。
+        <br>
+        ホラー表現や、不安・不快感を覚える可能性のある演出が含まれます。
+      </p>
+      <button onclick="showAgeCheck()">確認して進む</button>
+    </div>
+
+    <!-- 年齢確認 -->
+    <div class="intro-panel hidden" id="age-check">
+      <h2>年齢確認</h2>
+      <p>
+        あなたの年齢を設定してください。
+        <br>
+        本ゲームには、設定した年齢と同じ数の実績を解除することで獲得できる実績が存在します。
+      </p>
+
+      <input
+        type="number"
+        id="age-input"
+        min="1"
+        max="200"
+        step="1"
+        value="18"
+      >
+
+      <p>
+        年齢を公開したくない場合は、初期設定の「18」のまま進めることもできます。
+        <br>
+        入力した数値は実績の解除条件の判定にのみ使用します。
+      </p>
+
+      <p class="small-note">
+        ※この項目は実績用の設定であり、年齢制限の確認を目的としたものではありません。
+      </p>
+
+      <button onclick="confirmAge()">決定</button>
+    </div>
+
 
     <button class="move-object left-button" onclick="changeScreen(-1)">
       左へ
