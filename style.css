@@ -7,6 +7,14 @@
   position: relative;
 }
 
+.move-object:not(.visible) {
+  opacity: 0;
+}
+
+.move-object.visible.inactive {
+  opacity: 0.3;
+}
+
 #game-title {
   transition: opacity 1.5s ease;
 }
