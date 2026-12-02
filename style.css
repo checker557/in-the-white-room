@@ -151,7 +151,6 @@ h1 {
   padding: 30px;
   background: white;
   text-align: center;
-  pointer-events: none;
 }
 
 .intro-panel.hidden {
