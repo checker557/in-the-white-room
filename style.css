@@ -7,33 +7,15 @@
   position: relative;
 }
 
-.move-object:not(.visible) {
-  opacity: 0;
-}
-
-.move-object.visible.inactive {
-  opacity: 0.3;
-}
-
-#game-title {
-  transition: opacity 1.5s ease;
-}
-
-#game-title.hidden {
-  opacity: 0;
-}
 
 .move-object {
+  position: absolute;
+  top: 50%;
+  width: 100px;
+  height: 40px;
+  z-index: 5;
   opacity: 0;
   transition: opacity 1.5s ease;
-}
-
-.move-object.visible {
-  opacity: 1;
-}
-
-.inactive {
-  opacity: 0.3;
 }
 
 .move-object.visible {
