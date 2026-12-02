@@ -10,6 +10,8 @@
   opacity: 0;
   transition: opacity 0.3s ease;
   cursor: pointer;
+  pointer-events: auto;
+  z-index: 1000;
 }
 
 #game-title.title-visible {
