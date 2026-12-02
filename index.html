@@ -7,7 +7,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
+
 <script>
+let currentScreen = 1;
+
+function changeScreen(direction) {
+  const room = document.querySelector(".room-world");
 
   const nextScreen = currentScreen + direction;
 
@@ -16,18 +21,18 @@
   }
 
   currentScreen = nextScreen;
-  window.addEventListener("DOMContentLoaded", () => {
-  changeScreen(0);
-});
+
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
 
   document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
   document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
 }
-  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
-  window.addEventListener("DOMContentLoaded", () => {
+
+window.addEventListener("DOMContentLoaded", () => {
   changeScreen(0);
 });
 </script>
+
 
 <body>
   <div class="viewport">
