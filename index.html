@@ -88,7 +88,7 @@ function confirmAge() {
   const room = document.querySelector(".room-world");
 
     document.getElementById("terms-content").addEventListener("scroll", checkTermsScroll);
-
+    checkTermsScroll();
   room.style.transform = `translateX(-${currentScreen * 100}vw)`;
 });
 </script>
