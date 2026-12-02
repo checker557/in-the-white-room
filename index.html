@@ -48,9 +48,8 @@ function showAgeCheck() {
 function showTerms() {
   document.getElementById("oath-screen").classList.add("hidden");
   document.getElementById("terms-screen").classList.remove("hidden");
-}
 
-  function checkTermsScroll() {
+    function checkTermsScroll() {
   const content = document.getElementById("terms-content");
   const button = document.getElementById("terms-agree-button");
 
@@ -58,6 +57,7 @@ function showTerms() {
     button.disabled = false;
     button.textContent = "同意して進む";
   }
+}
 }
 
   function finishTerms() {
