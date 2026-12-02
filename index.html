@@ -31,6 +31,16 @@ function changeScreen(direction) {
 window.addEventListener("DOMContentLoaded", () => {
   changeScreen(0);
 });
+let gameStarted = false;
+
+function startGame() {
+  if (gameStarted) return;
+
+  gameStarted = true;
+
+  document.getElementById("game-title").classList.add("hidden");
+}
+  document.querySelector(".viewport").addEventListener("click", startGame);
 </script>
 
 
