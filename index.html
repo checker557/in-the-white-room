@@ -33,8 +33,9 @@ function startGame() {
   if (gameStarted) return;
 
   gameStarted = true;
+const title = document.getElementById("game-title");
+title.style.opacity = "0";
 
-  document.getElementById("game-title").classList.add("hidden");
   document.querySelectorAll(".move-object").forEach(button => {
   button.classList.add("visible");
 });
@@ -120,8 +121,6 @@ window.addEventListener("DOMContentLoaded", () => {
     <button class="move-object right-button" onclick="changeScreen(1)">
       右へ
     </button>
-
-    <link rel="stylesheet" href="style.css?v=2">
     
   </div>
 </body>
