@@ -37,6 +37,9 @@ function startGame() {
   gameStarted = true;
 
   document.getElementById("game-title").classList.add("hidden");
+  document.querySelectorAll(".move-object").forEach(button => {
+  button.classList.add("visible");
+});
 }
 
 window.addEventListener("DOMContentLoaded", () => {
