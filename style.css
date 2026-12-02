@@ -15,6 +15,10 @@
   }
 }
 
+.hidden {
+  display: none;
+}
+
 #start-guide {
   animation: pulse 1.5s ease-in-out infinite;
 }
