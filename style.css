@@ -15,6 +15,15 @@
   opacity: 0;
 }
 
+.move-object {
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+.move-object.visible {
+  opacity: 1;
+}
+
 .inactive {
   opacity: 0.3;
 }
