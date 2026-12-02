@@ -9,7 +9,17 @@
 
 <script>
 let currentScreen = 1;
-let gameStarted = false;
+let gameStarted = false; 
+
+function startGame() {
+  if (gameStarted) return;
+
+  gameStarted = true;
+
+  document.querySelectorAll(".move-object").forEach(button => {
+    button.classList.add("visible");
+  });
+}
 
 function changeScreen(direction) {
   if (!gameStarted) return;
