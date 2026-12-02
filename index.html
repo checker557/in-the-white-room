@@ -1,7 +1,3 @@
-
-
-
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -12,7 +8,7 @@
 </head>
 
 <script>
-let currentScreen = 0;
+let currentScreen = 1;
 
 function changeScreen(direction) {
   const room = document.querySelector(".room-world");
@@ -24,7 +20,9 @@ function changeScreen(direction) {
   }
 
   currentScreen = nextScreen;
-  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+  window.addEventListener("DOMContentLoaded", () => {
+  changeScreen(0);
+});
 
   document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
   document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
