@@ -15,7 +15,7 @@
   height: 40px;
   z-index: 5;
   opacity: 0;
-  transition: opacity 3s ease;
+  transition: opacity 5s ease;
 }
 
 .move-object.visible {
