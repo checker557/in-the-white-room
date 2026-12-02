@@ -29,17 +29,6 @@ function changeScreen(direction) {
   document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
 }
 
-function startGame() {
-  if (gameStarted) return;
-
-  gameStarted = true;
-
-  const title = document.getElementById("game-title");
-  title.style.opacity = "0";
-
-  document.getElementById("horror-warning").classList.remove("hidden");
-}
-
 function showAgeCheck() {
   document.getElementById("horror-warning").classList.add("hidden");
   document.getElementById("age-check").classList.remove("hidden");
@@ -62,12 +51,8 @@ function showTerms() {
   }
 }
 
-  function finishTerms() {
+function finishTerms() {
   document.getElementById("terms-screen").classList.add("hidden");
-
-  document.querySelectorAll(".move-object").forEach(button => {
-    button.classList.add("visible");
-  });
 
   const title = document.getElementById("game-title");
   title.classList.remove("hidden");
