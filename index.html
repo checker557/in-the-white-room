@@ -67,6 +67,9 @@ function showTerms() {
 
   document.querySelectorAll(".move-object").forEach(button => {
     button.classList.add("visible");
+    const title = document.getElementById("game-title");
+title.classList.remove("hidden");
+title.classList.add("title-visible");
   });
 }
 
@@ -121,7 +124,7 @@ function confirmAge() {
       <div class="screen" id="center-screen">
         
          <div class="room">
-          <h1 id="game-title" onclick="startGame()">In the White Room</h1>
+          <h1 id="game-title" class="hidden" onclick="startGame()">In the White Room</h1>
          </div>
 
         <!-- 境界線 -->
