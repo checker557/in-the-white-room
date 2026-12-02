@@ -133,8 +133,6 @@ h1 {
   font-size: 24px;
   font-weight: normal;
   z-index: 20;
-  pointer-events: auto;
-
 }
 
 .right-wall {
