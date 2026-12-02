@@ -45,6 +45,12 @@ function showAgeCheck() {
   document.getElementById("age-check").classList.remove("hidden");
 }
 
+    function showTerms() {
+  document.getElementById("oath-screen").classList.add("hidden");
+
+  // 次は利用規約画面を表示する予定
+}
+
 function confirmAge() {
   const ageInput = document.getElementById("age-input");
   const age = Number(ageInput.value);
@@ -60,12 +66,6 @@ function confirmAge() {
   document.getElementById("oath-screen").classList.remove("hidden");
 
   // 次は宣誓画面へ進む処理を追加する予定
-}
-
-  function showTerms() {
-  document.getElementById("oath-screen").classList.add("hidden");
-
-  // 次は利用規約画面を表示する予定
 }
   window.addEventListener("DOMContentLoaded", () => {
   const room = document.querySelector(".room-world");
