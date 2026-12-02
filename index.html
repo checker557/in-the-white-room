@@ -37,7 +37,7 @@
             <h1 id="game-title" class="hidden">
                In the White Room
             </h1>
-　　　　　　　　<p id="start-guide">画面をクリックしてスタート</p>
+　　　　　　　　<p id="start-guide" class="hidden">画面をクリックしてスタート</p>
          </div>
        
         <!-- 境界線 -->
@@ -250,6 +250,7 @@ function startGame() {
   const title = document.getElementById("game-title");
 
   title.classList.remove("title-visible");
+  document.getElementById("start-guide").classList.add("hidden")
   document.querySelectorAll(".move-object").forEach(button => {
     button.classList.add("visible");
   });
@@ -297,6 +298,7 @@ function showTerms() {
 
 function finishTerms() {
   document.getElementById("terms-screen").classList.add("hidden");
+  document.getElementById("start-guide").classList.remove("hidden")
 
   const title = document.getElementById("game-title");
   title.classList.remove("hidden");
