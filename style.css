@@ -6,6 +6,15 @@
   position: relative;
 }
 
+#game-title {
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+#game-title.title-visible {
+  opacity: 1;
+}
+
 
 .move-object {
   position: absolute;
