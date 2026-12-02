@@ -7,95 +7,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<script>
-let currentScreen = 1;
-let gameStarted = false; 
-
-function startGame() {
-  if (gameStarted) return;
-
-  gameStarted = true;
-  
-  const title = document.getElementById("game-title");
-
-  title.classList.remove("title-visible");
-  document.querySelectorAll(".move-object").forEach(button => {
-    button.classList.add("visible");
-  });
-} 
-
-function changeScreen(direction) {
-  if (!gameStarted) return;
-
-  const room = document.querySelector(".room-world");
-  const nextScreen = currentScreen + direction;
-
-  if (nextScreen < 0 || nextScreen > 2) {
-    return;
-  }
-
-  currentScreen = nextScreen;
-
-  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
-
-  document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
-  document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
-}
-
-function showAgeCheck() {
-  document.getElementById("horror-warning").classList.add("hidden");
-  document.getElementById("age-check").classList.remove("hidden");
-}
-
-function showTerms() {
-  document.getElementById("oath-screen").classList.add("hidden");
-  document.getElementById("terms-screen").classList.remove("hidden");
-
-  checkTermsScroll();
-}
-
-  function checkTermsScroll() {
-  const content = document.getElementById("terms-content");
-  const button = document.getElementById("terms-agree-button");
-
-  if (content.scrollTop + content.clientHeight >= content.scrollHeight - 5) {
-    button.disabled = false;
-    button.textContent = "同意して進む";
-  }
-}
-
-function finishTerms() {
-  document.getElementById("terms-screen").classList.add("hidden");
-
-  const title = document.getElementById("game-title");
-  title.classList.remove("hidden");
-  title.classList.add("title-visible");
-}
-
-function confirmAge() {
-  const ageInput = document.getElementById("age-input");
-  const age = Number(ageInput.value);
-
-  if (!Number.isInteger(age) || age < 1 || age > 200) {
-    alert("1〜200の整数を入力してください。");
-    return;
-  }
-
-  localStorage.setItem("playerAge", age);
-
-  document.getElementById("age-check").classList.add("hidden");
-  document.getElementById("oath-screen").classList.remove("hidden");
-
-  // 次は宣誓画面へ進む処理を追加する予定
-}
-  window.addEventListener("DOMContentLoaded", () => {
-  const room = document.querySelector(".room-world");
-
-    document.getElementById("terms-content").addEventListener("scroll", checkTermsScroll);
-    
-  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
-});
-</script>
 <body>
   <div class="viewport">
     <div class="room-world">
@@ -323,5 +234,96 @@ function confirmAge() {
     </button>
     
   </div>
+  
+<script>
+let currentScreen = 1;
+let gameStarted = false; 
+
+function startGame() {
+  if (gameStarted) return;
+
+  gameStarted = true;
+  
+  const title = document.getElementById("game-title");
+
+  title.classList.remove("title-visible");
+  document.querySelectorAll(".move-object").forEach(button => {
+    button.classList.add("visible");
+  });
+} 
+
+function changeScreen(direction) {
+  if (!gameStarted) return;
+
+  const room = document.querySelector(".room-world");
+  const nextScreen = currentScreen + direction;
+
+  if (nextScreen < 0 || nextScreen > 2) {
+    return;
+  }
+
+  currentScreen = nextScreen;
+
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+
+  document.querySelector(".left-button").classList.toggle("inactive", currentScreen === 0);
+  document.querySelector(".right-button").classList.toggle("inactive", currentScreen === 2);
+}
+
+function showAgeCheck() {
+  document.getElementById("horror-warning").classList.add("hidden");
+  document.getElementById("age-check").classList.remove("hidden");
+}
+
+function showTerms() {
+  document.getElementById("oath-screen").classList.add("hidden");
+  document.getElementById("terms-screen").classList.remove("hidden");
+
+  checkTermsScroll();
+}
+
+  function checkTermsScroll() {
+  const content = document.getElementById("terms-content");
+  const button = document.getElementById("terms-agree-button");
+
+  if (content.scrollTop + content.clientHeight >= content.scrollHeight - 5) {
+    button.disabled = false;
+    button.textContent = "同意して進む";
+  }
+}
+
+function finishTerms() {
+  document.getElementById("terms-screen").classList.add("hidden");
+
+  const title = document.getElementById("game-title");
+  title.classList.remove("hidden");
+  title.classList.add("title-visible");
+}
+
+function confirmAge() {
+  const ageInput = document.getElementById("age-input");
+  const age = Number(ageInput.value);
+
+  if (!Number.isInteger(age) || age < 1 || age > 200) {
+    alert("1〜200の整数を入力してください。");
+    return;
+  }
+
+  localStorage.setItem("playerAge", age);
+
+  document.getElementById("age-check").classList.add("hidden");
+  document.getElementById("oath-screen").classList.remove("hidden");
+
+  // 次は宣誓画面へ進む処理を追加する予定
+}
+  window.addEventListener("DOMContentLoaded", () => {
+  const room = document.querySelector(".room-world");
+
+    document.getElementById("terms-content").addEventListener("scroll", checkTermsScroll);
+    
+  room.style.transform = `translateX(-${currentScreen * 100}vw)`;
+});
+</script>
+
 </body>
 </html>
