@@ -6,6 +6,10 @@
   position: relative;
 }
 
+<style>
+.example{background: 000000;}
+</style>
+
 .oath-list {
   text-align: left;
   padding-left: 1.5em;
