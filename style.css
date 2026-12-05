@@ -10,6 +10,8 @@
   background-color: #000000;
   color: #ffffff;
   border: none;
+  font-size: 24px;
+  padding: 12px;
 }
 
 .oath-list {
