@@ -6,7 +6,12 @@
   position: relative;
 }
 
-.example{background: #000000;}
+.mybtn{
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+}
 
 .oath-list {
   text-align: left;
