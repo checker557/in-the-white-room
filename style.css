@@ -50,6 +50,14 @@
   display: none;
 }
 
+#age-input {
+  width: 120px;
+  height: 40px;
+  font-size: 40px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
 #start-guide {
   position: absolute;
   top: 45%;
