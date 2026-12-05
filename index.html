@@ -248,6 +248,10 @@ let currentScreen = 1;
 let gameStarted = false; 
 let titleReady = false;
 
+function setOverlay(visible) {
+  document.getElementById("screen-overlay").style.display =
+    visible ? "block" : "none";
+}
 
 function startGame() {
   if (!titleReady || gameStarted) return;
@@ -305,6 +309,7 @@ function showTerms() {
 
 function finishTerms() {
   document.getElementById("terms-screen").classList.add("hidden");
+  setOverlay(false);
   titleReady = true;
   document.getElementById("start-guide").classList.remove("hidden");
 
