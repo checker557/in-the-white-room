@@ -6,9 +6,7 @@
   position: relative;
 }
 
-<style>
-.example{background: 000000;}
-</style>
+.example{background: #000000;}
 
 .oath-list {
   text-align: left;
