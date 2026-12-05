@@ -21,6 +21,16 @@
   font-size: 0.9em;
 }
 
+.oath-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  text-align: left;
+  padding: 15px;
+  border: 1px solid #cccccc;
+  margin-bottom: 20px;
+}
+
 #start-guide {
   position: absolute;
   top: 45%;
