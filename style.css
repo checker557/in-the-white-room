@@ -6,6 +6,17 @@
   position: relative;
 }
 
+.age-input-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.age-input-area span {
+  font-size: 18px;
+}
+
 .mybtn{
   background-color: transparent;
   color: #000000;
