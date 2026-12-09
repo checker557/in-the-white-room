@@ -91,6 +91,13 @@
   }
 }
 
+@media (max-height: 600px) {
+  .intro-panel {
+    height: 90vh;
+    padding: 15px;
+  }
+}
+
 .hidden {
   display: none;
 }
@@ -244,6 +251,8 @@ h1 {
   width: 80%;
   max-width: 600px;
   height: 70vh;
+  max-height: 90vh;
+  overflow: hidden;
   box-sizing: border-box;
   padding: 30px;
   background: white;
